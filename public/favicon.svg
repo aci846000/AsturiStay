@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#111111" />
+  <!-- Chimney -->
+  <rect x="42" y="12" width="8" height="12" rx="1.5" fill="#0EA5E9" />
+  <!-- Pitched Roof -->
+  <path d="M10 30L32 12L54 30" stroke="#0EA5E9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Letter A Body -->
+  <path d="M20 52L29.5 26H34.5L44 52H36.5L32 39L27.5 52H20Z" fill="#22E556" />
+  <!-- Arched Doorway -->
+  <path d="M28.5 52V45.5C28.5 43.567 30.067 42 32 42C33.933 42 35.5 43.567 35.5 45.5V52H28.5Z" fill="#0EA5E9" />
+</svg>
